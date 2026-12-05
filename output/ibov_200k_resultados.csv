@@ -1,11 +1,11 @@
 ﻿cenário,método,<= 0.5a,<= 1a,<= 2a,<= 3a,<= 5a,mediana (anos)
-histórico completo,analítico (GBM),48.6,66.1,79.7,85.7,91.5,
-histórico completo,Monte Carlo (GBM),46.1,64.3,78.5,84.4,90.6,0.6
-histórico completo,bootstrap em blocos,42.9,63.5,78.7,85.2,91.3,0.6
-últimos 5 anos,analítico (GBM),35.2,58.4,77.7,86.0,93.3,
-últimos 5 anos,Monte Carlo (GBM),32.8,56.5,76.9,85.5,93.0,0.8
-últimos 5 anos,bootstrap em blocos,29.5,55.7,77.1,85.9,93.4,0.9
-sem drift (mu=0),analítico (GBM),37.5,51.3,62.4,67.5,72.7,
-sem drift (mu=0),Monte Carlo (GBM),34.8,49.0,60.5,65.8,71.1,1.1
-sem drift (mu=0),bootstrap em blocos,30.0,45.5,58.0,63.7,69.6,1.3
-frequência histórica,janelas móveis,40.6,57.8,73.1,78.2,88.1,
+histórico completo,analítico (GBM),47.8,65.6,79.3,85.4,91.3,
+histórico completo,Monte Carlo (GBM),45.4,63.7,78.1,84.2,90.5,0.6
+histórico completo,bootstrap em blocos,42.1,62.6,78.3,84.9,91.0,0.6
+últimos 5 anos,analítico (GBM),34.7,58.2,77.8,86.2,93.5,
+últimos 5 anos,Monte Carlo (GBM),32.1,56.2,76.9,85.7,93.2,0.8
+últimos 5 anos,bootstrap em blocos,28.7,55.4,77.1,86.1,93.4,0.9
+sem drift (mu=0),analítico (GBM),36.8,50.7,61.8,67.0,72.3,
+sem drift (mu=0),Monte Carlo (GBM),34.0,48.3,60.0,65.4,70.8,1.1
+sem drift (mu=0),bootstrap em blocos,29.2,44.8,57.4,63.4,69.2,1.3
+frequência histórica,janelas móveis,39.9,57.0,72.6,77.9,87.9,
